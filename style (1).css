@@ -1,0 +1,6 @@
+body{margin:0;overflow:hidden;background:#0b0f2a;color:#eef;font:16px system-ui,sans-serif}
+header{position:fixed;top:0;left:0;right:0;padding:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,button{font:inherit;padding:10px 16px;border-radius:8px;border:2px solid #6ef3d6;background:#141a40;color:#eef}
+button{background:#6ef3d6;color:#0b0f2a;font-weight:700;cursor:pointer}
+#info{position:fixed;left:16px;bottom:16px;right:16px;pointer-events:none}
+canvas{display:block;touch-action:none}
